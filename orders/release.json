@@ -1,5 +1,6 @@
 {
   "version": 9,
+  "interfaceRevision": 2,
   "kind": "standalone-source",
   "generatedAt": "2026-11-29T14:15:51.803548+00:00",
   "analysisStartDate": "2019-07-01",
@@ -66,7 +67,7 @@
     "lunch_products": 40,
     "lunch_candidates": 3
   },
-  "htmlSha256": "879280719031baaa04b8bca464a5f2622e191f9634d9430fd4fd7146e3fd8392",
+  "htmlSha256": "60fd9b3dc447d5e3607f0021592c922b5a1c0c5718333e5ed1d426eebb8bbe19",
   "snapshotSha256": "4a182ae1643163b992010b198c956b91b34a1a27a91d0eaa6d55731e13bf851b",
-  "htmlBytes": 44845680
+  "htmlBytes": 44847437
 }
