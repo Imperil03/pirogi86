@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "interfaceRevision": 6,
+  "interfaceRevision": 7,
   "kind": "standalone-source",
   "generatedAt": "2026-11-29T14:15:51.803548+00:00",
   "analysisStartDate": "2019-07-01",
@@ -68,11 +68,12 @@
     "lunch_candidates": 15,
     "building_frequency_monthly": 2403,
     "building_frequency_recency": 27,
-    "lunch_menu_items": 10
+    "lunch_menu_items": 10,
+    "lunch_category_windows": 4
   },
-  "htmlSha256": "dc9f2514e7fe7076bf59e8c0ec1b26489c724e197021b0b8da6ade8a69a6f026",
-  "snapshotSha256": "7a40b6a8364c515a246550f91bfb296cc95bc102c30e12c8846f07e009f8cdc6",
-  "htmlBytes": 45168547,
+  "htmlSha256": "45c7beced37ecd80467613b185f868306d455da36447ae5c0d3462e643534727",
+  "snapshotSha256": "f9430f3038b38ced6889cd923395286ef2abe98694f6e75ac062534aac8dcaa1",
+  "htmlBytes": 45182958,
   "frequencyAddresses": 27,
   "menuPricesAsOf": "2026-11-30"
 }
