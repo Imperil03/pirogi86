@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "interfaceRevision": 7,
+  "interfaceRevision": 8,
   "kind": "standalone-source",
   "generatedAt": "2026-11-29T14:15:51.803548+00:00",
   "analysisStartDate": "2019-07-01",
@@ -65,15 +65,17 @@
     "building_places": 25,
     "lunch_categories": 4,
     "lunch_products": 40,
-    "lunch_candidates": 15,
+    "lunch_candidates": 25,
     "building_frequency_monthly": 2403,
     "building_frequency_recency": 27,
-    "lunch_menu_items": 10,
+    "lunch_menu_items": 13,
+    "breakfast_menu_items": 4,
+    "breakfast_candidates": 2,
     "lunch_category_windows": 4
   },
-  "htmlSha256": "45c7beced37ecd80467613b185f868306d455da36447ae5c0d3462e643534727",
-  "snapshotSha256": "f9430f3038b38ced6889cd923395286ef2abe98694f6e75ac062534aac8dcaa1",
-  "htmlBytes": 45182958,
+  "htmlSha256": "dca24874855227bd1acdf23fe9e676ed9a3c48d3e438cd2e168675274fbf4aa1",
+  "snapshotSha256": "649f6bc6a1c8fdfd14c4d439b959607dd6142f67ecc315700276f7845f649b53",
+  "htmlBytes": 45198999,
   "frequencyAddresses": 27,
   "menuPricesAsOf": "2026-11-30"
 }
