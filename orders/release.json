@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "interfaceRevision": 4,
+  "interfaceRevision": 5,
   "kind": "standalone-source",
   "generatedAt": "2026-11-29T14:15:51.803548+00:00",
   "analysisStartDate": "2019-07-01",
@@ -70,9 +70,9 @@
     "building_frequency_recency": 27,
     "lunch_menu_items": 10
   },
-  "htmlSha256": "fba989ccd0e49a026876dc28a953a90a6bf5d8543a9051a2d088061d66c7dbb4",
+  "htmlSha256": "1bac54e607595e5ad1ff5d975b24e1b980eb56e203ca87b6309837438482ff10",
   "snapshotSha256": "7a40b6a8364c515a246550f91bfb296cc95bc102c30e12c8846f07e009f8cdc6",
-  "htmlBytes": 45174396,
+  "htmlBytes": 45167912,
   "frequencyAddresses": 27,
   "menuPricesAsOf": "2026-11-30"
 }
